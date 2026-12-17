@@ -1,8 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "model": {
     "owner": "google",
-    "name": "nano-banana"
+    "name": "nano-banana-3",
+    "resolution": "1K"
   },
   "links": {
     "privacy": "https://exlinetr.github.io/buildmate-glare-c340eb-pages/privacy.html",
@@ -37,5 +38,27 @@
       "premium": true,
       "prompt": "This is a real photo of a person wearing dark sunglasses. Edit only the inside of the two sunglass lenses: remove the reflected images mirrored on them (window, room, person, phone, sky, lights and bright spots). Nothing else in the photo may change. The lenses must stay dark, tinted and opaque, with exactly the same color, hue and darkness as the reflection-free parts of the original lenses. The eyes must stay hidden: do not add, reveal or draw eyes, eyebrows or skin inside the lenses. The lenses must still look like real curved glossy glass photographed in the same light, not a flat painted or matte fill: keep a subtle natural tonal gradient that follows the lens curvature, slightly lighter toward the edges, a soft faint sheen from the ambient light, a very thin subtle highlight along the inner rim, and the same noise, grain, sharpness and compression texture as the rest of the photo. Keep the sunglasses frame exactly as it is: same shape, size, thickness, metal or plastic color, shine, bridge, nose pads, hinges, temples and their position on the face. The lens outline must follow the original frame exactly. Do not change the face, identity, skin, makeup, expression, hair, jewelry, clothing, hands, tattoos, pose, background, colors, white balance, exposure, contrast or lighting. Do not retouch, beautify, smooth, sharpen, upscale, zoom, crop, reframe or change the aspect ratio. Everything outside the two lenses must remain pixel-identical to the original photo. Output the same photo with only the reflections on the sunglass lenses removed."
     }
-  ]
+  ],
+  "try_on": {
+    "mode": {
+      "key": "try_on_glasses",
+      "title": "Try On Glasses",
+      "subtitle": "See any pair on your own face, ours or yours",
+      "icon": "eyeglasses",
+      "paywall_source": "try_on_glasses",
+      "premium": true,
+      "prompt": "Put the glasses from the second image on the person in the first image. This is a local edit, not a new photo. Everything outside the glasses stays exactly as it is in the first image: same framing, zoom, crop and aspect ratio, same head position and size, same face, eyes, gaze, expression, skin, makeup, hair, clothing, background, light and colors. Do not move, retouch, beautify, relight or redraw the person. The second image is a product photo on a white canvas showing {glasses}. Copy these glasses exactly: same outline, lens shape, rim thickness, bridge, temples, material, color, pattern and lens tint, with plain unmarked surfaces. Fit them realistically: the bridge rests on the nose, each eye sits in the center of its lens, the frame matches the width, tilt and perspective of the face, the temple arms run back to the ears and go behind the hair, with a soft contact shadow on the skin. Clear lenses are fully transparent and free of reflections, so the person's own eyes stay visible and unchanged. Sunglass lenses are plain, smooth and as dark as in the second image. If the person already wears glasses, replace them, so exactly one pair is visible. Return the first image at its original framing with only the glasses added."
+    },
+    "custom_prompt": "Put the glasses from the second image on the person in the first image. This is a local edit, not a new photo. Everything outside the glasses stays exactly as it is in the first image: same framing, zoom, crop and aspect ratio, same head position and size, same face, eyes, gaze, expression, skin, makeup, hair, clothing, background, light and colors. Do not move, retouch, beautify, relight or redraw the person. The second image only shows which glasses to use; it may be a product photo, a screenshot, glasses on a table or glasses worn by somebody else. Take nothing else from it: no face, skin, hair, hand, text, background or light. Copy these glasses exactly: same outline, lens shape, rim thickness, temples, material, color, pattern and lens tint. Keep the bridge construction: one single bridge with bare skin above it, unless a second top bar is clearly visible in the second image. If several pairs are visible, use the largest one; if a part is hidden, complete it symmetrically. Fit them realistically: the bridge rests on the nose, each eye sits in the center of its lens, the frame matches the width, tilt and perspective of the face, the temple arms run back to the ears and go behind the hair, with a soft contact shadow on the skin. Clear lenses are fully transparent and free of reflections, so the person's own eyes stay visible and unchanged. Sunglass lenses are plain, smooth and as dark as in the second image. If the person already wears glasses, replace them, so exactly one pair is visible. Return the first image at its original framing with only the glasses added.",
+    "frames": [
+      { "key": "black_rectangle", "title": "Bold Black", "image": "glasses_black_rectangle", "description": "bold matte black rectangular acetate eyeglasses with clear lenses" },
+      { "key": "tortoise_round", "title": "Round Tortoise", "image": "glasses_tortoise_round", "description": "fully round glasses with a thick tortoiseshell acetate rim, a keyhole bridge, tortoiseshell temples and clear lenses" },
+      { "key": "gold_round", "title": "Gold Wire", "image": "glasses_gold_round", "description": "thin round gold metal wire eyeglasses with clear lenses" },
+      { "key": "crystal_square", "title": "Crystal Clear", "image": "glasses_crystal_square", "description": "square transparent crystal acetate eyeglasses with clear lenses" },
+      { "key": "burgundy_cat_eye", "title": "Cat-Eye", "image": "glasses_burgundy_cat_eye", "description": "glossy burgundy cat-eye acetate eyeglasses with clear lenses" },
+      { "key": "browline", "title": "Browline", "image": "glasses_browline", "description": "browline eyeglasses with a black upper rim, a thin silver metal lower rim and clear lenses" },
+      { "key": "gold_aviator", "title": "Aviator", "image": "glasses_gold_aviator", "description": "thin gold metal teardrop-shaped pilot sunglasses with a double bridge and plain solid dark green lenses" },
+      { "key": "black_sunglasses", "title": "Classic Black", "image": "glasses_black_sunglasses", "description": "thick glossy black angular acetate sunglasses with plain solid dark grey lenses" }
+    ]
+  }
 }
