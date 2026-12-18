@@ -39,6 +39,17 @@
       "prompt": "This is a real photo of a person wearing dark sunglasses. Edit only the inside of the two sunglass lenses: remove the reflected images mirrored on them (window, room, person, phone, sky, lights and bright spots). Nothing else in the photo may change. The lenses must stay dark, tinted and opaque, with exactly the same color, hue and darkness as the reflection-free parts of the original lenses. The eyes must stay hidden: do not add, reveal or draw eyes, eyebrows or skin inside the lenses. The lenses must still look like real curved glossy glass photographed in the same light, not a flat painted or matte fill: keep a subtle natural tonal gradient that follows the lens curvature, slightly lighter toward the edges, a soft faint sheen from the ambient light, a very thin subtle highlight along the inner rim, and the same noise, grain, sharpness and compression texture as the rest of the photo. Keep the sunglasses frame exactly as it is: same shape, size, thickness, metal or plastic color, shine, bridge, nose pads, hinges, temples and their position on the face. The lens outline must follow the original frame exactly. Do not change the face, identity, skin, makeup, expression, hair, jewelry, clothing, hands, tattoos, pose, background, colors, white balance, exposure, contrast or lighting. Do not retouch, beautify, smooth, sharpen, upscale, zoom, crop, reframe or change the aspect ratio. Everything outside the two lenses must remain pixel-identical to the original photo. Output the same photo with only the reflections on the sunglass lenses removed."
     }
   ],
+  "scene_modes": [
+    {
+      "key": "remove_window_reflection",
+      "title": "Window Reflection",
+      "subtitle": "Clean reflections from photos taken through glass",
+      "icon": "window.casement",
+      "paywall_source": "remove_window_reflection",
+      "premium": true,
+      "prompt": "This photo was taken through a pane of glass, such as a window, shop window, car or airplane window, glass door, aquarium, museum display case or picture frame. Remove every reflection mirrored on the glass: the photographer, the phone or camera, people, the room or interior behind the camera, lamps, ceiling lights, screens, the sky and bright glare spots, as well as the hazy washed-out veil and color cast the reflections leave. Reveal the scene behind the glass clearly and naturally, reconstructing the areas the reflections covered from what is already partly visible, with the same objects, people, shapes, text, colors, lighting and perspective. Keep everything that is really behind the glass exactly as it is: do not add, remove, move or invent objects, people, faces or text, and do not change identities, expressions or poses. Keep the window frame, mullions and any stickers, dirt or raindrops only if they are physically on the glass and part of the scene. Do not retouch, beautify, stylize, relight, sharpen, upscale, zoom, crop, reframe or change the aspect ratio, white balance or the overall exposure beyond removing the reflection haze. Keep the original noise, grain and sharpness. Output the same photo as if it had been taken with no reflections on the glass."
+    }
+  ],
   "try_on": {
     "mode": {
       "key": "try_on_glasses",
